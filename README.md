@@ -24,7 +24,7 @@ Use a Sentry Python project's DSN in the environment variable `SENTRY_DSN` (do n
 [Open the live runnable notebook in Google Colab](https://colab.research.google.com/github/mosemose3210-creator/sentry-evidence-gate/blob/main/Evidence_Gate_Demo.ipynb).
 
 [Recorded execution of the conditional case](demo.mp4). This silent demo shows the real CLI output from a local model invocation; it is not a simulated verdict. A local machine can also run the same case.
-`Evidence_Gate_Demo.ipynb` includes code and a short (case 5) live run. Open from a publicly accessible repository with Google Colab, or launch in Jupyter locally. Colab free compute availability and the dependency build are not guaranteed; no public link has been created yet. Model weights are downloaded from the official repository when the notebook is run. No Sentry credentials needed to run locally. A local-only notebook demo does not replace the actual Sentry dashboard traces required by the contest.
+`Evidence_Gate_Demo.ipynb` includes code and a short (case 5) live run. Open from a publicly accessible repository with Google Colab, or launch in Jupyter locally. The public notebook link is provided above; Colab free compute availability and the dependency build are not guaranteed. The recorded execution provides a credential-free demo. Model weights are downloaded from the official repository when the notebook is run. No Sentry credentials needed to run locally. A local-only notebook demo does not replace the actual Sentry dashboard traces required by the contest.
 
 ## Credits
 - Qwen team: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF
