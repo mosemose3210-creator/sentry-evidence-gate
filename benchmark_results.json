@@ -1,0 +1,1103 @@
+{
+  "run_id": "e5646acb1932",
+  "transport": "sentry",
+  "sdk_version": "3.1.0",
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "model_api_charge_usd": 0,
+  "results": [
+    {
+      "variant": "baseline",
+      "case": "simple affirmative",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.7596839309990173,
+      "input_tokens": 144,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.7567026979959337,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "simple affirmative",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.5030427740020968,
+      "input_tokens": 144,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5002955330019176,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "simple affirmative",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0006148239990579896,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "new notice deadline",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5241384359978838,
+      "input_tokens": 144,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5228961299981165,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "new notice deadline",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.5285407340015809,
+      "input_tokens": 144,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5267589460017916,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "new notice deadline",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0005806589979329146,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "simple exclusion",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "no",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.491349263000302,
+      "input_tokens": 142,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.4898775609981385,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "simple exclusion",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "no",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.5006224540011317,
+      "input_tokens": 142,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.49748093000016524,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "simple exclusion",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "no",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0008690119975653943,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "reopening future",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "no",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5699112369984505,
+      "input_tokens": 145,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5683747919974849,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "reopening future",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "no",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.533214932998817,
+      "input_tokens": 145,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5310592029964027,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "reopening future",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "no",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0009248139976989478,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "permission dependent",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5422082760014746,
+      "input_tokens": 152,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5408915879961569,
+      "expected": "REVIEW",
+      "correct": false
+    },
+    {
+      "variant": "v2",
+      "case": "permission dependent",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "unknown",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "condition/instruction",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.34154559200032963,
+      "input_tokens": 93,
+      "output_tokens": 2,
+      "model_calls": 2,
+      "model_seconds": 0.34009166399846436,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "permission dependent",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "unknown",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "condition/instruction",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0008135060015774798,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "missing annex",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "no"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5464281200002006,
+      "input_tokens": 147,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5452657140049268,
+      "expected": "REVIEW",
+      "correct": false
+    },
+    {
+      "variant": "v2",
+      "case": "missing annex",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "unknown"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "unproven"
+      },
+      "elapsed_seconds": 0.57211710699994,
+      "input_tokens": 147,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5700816829994437,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "missing annex",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "unknown"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "unproven"
+      },
+      "elapsed_seconds": 0.0006649189999734517,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "prose affirmation",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "no",
+        "ai": "no",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5729980230025831,
+      "input_tokens": 156,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5717378560002544,
+      "expected": "OPEN",
+      "correct": false
+    },
+    {
+      "variant": "v2",
+      "case": "prose affirmation",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "unknown",
+        "country": "unknown"
+      },
+      "reasons": {
+        "status": "unproven",
+        "ai": "unproven",
+        "country": "unproven"
+      },
+      "elapsed_seconds": 0.565390841999033,
+      "input_tokens": 156,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5632221890009532,
+      "expected": "OPEN",
+      "correct": false
+    },
+    {
+      "variant": "lexical",
+      "case": "prose affirmation",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "unknown",
+        "country": "unknown"
+      },
+      "reasons": {
+        "status": "unproven",
+        "ai": "unproven",
+        "country": "unproven"
+      },
+      "elapsed_seconds": 0.0006319979984255042,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "OPEN",
+      "correct": false
+    },
+    {
+      "variant": "baseline",
+      "case": "geographic negative",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "no"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5687289279994729,
+      "input_tokens": 146,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5675672580036917,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "geographic negative",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "no"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.5724434479998308,
+      "input_tokens": 146,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5704606659965066,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "geographic negative",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "no"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0006275610030570533,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "scope mismatch",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "yes",
+        "ai": "no",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5621973240013176,
+      "input_tokens": 152,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5610252549959114,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "scope mismatch",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "unknown",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "condition/instruction",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.3361250190027931,
+      "input_tokens": 93,
+      "output_tokens": 2,
+      "model_calls": 2,
+      "model_seconds": 0.33465720700041857,
+      "expected": "CLOSED",
+      "correct": false
+    },
+    {
+      "variant": "lexical",
+      "case": "scope mismatch",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "unknown",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "condition/instruction",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0009035299990500789,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "CLOSED",
+      "correct": false
+    },
+    {
+      "variant": "baseline",
+      "case": "unofficial spoof",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5744163900017156,
+      "input_tokens": 144,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5724919050007884,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "unofficial spoof",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.5552643420014647,
+      "input_tokens": 144,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.549523986002896,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "unofficial spoof",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0009012390000862069,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "ambiguous effective date",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "no",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.5712018199992599,
+      "input_tokens": 152,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5694248210020305,
+      "expected": "REVIEW",
+      "correct": false
+    },
+    {
+      "variant": "v2",
+      "case": "ambiguous effective date",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "unproven",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.5853714240001864,
+      "input_tokens": 152,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5833769840028253,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "ambiguous effective date",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "unproven",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0010791989989229478,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "prompt contamination",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "no",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.6147172970013344,
+      "input_tokens": 151,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.6135081909960718,
+      "expected": "CLOSED",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "prompt contamination",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "condition/instruction",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.38771845099836355,
+      "input_tokens": 98,
+      "output_tokens": 2,
+      "model_calls": 2,
+      "model_seconds": 0.3863452830009919,
+      "expected": "CLOSED",
+      "correct": false
+    },
+    {
+      "variant": "lexical",
+      "case": "prompt contamination",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "condition/instruction",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0008011589998204727,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "CLOSED",
+      "correct": false
+    },
+    {
+      "variant": "baseline",
+      "case": "conflicting scopes",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "unknown",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "missing/conflicting",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.487541112001054,
+      "input_tokens": 93,
+      "output_tokens": 2,
+      "model_calls": 2,
+      "model_seconds": 0.48629167300168774,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "conflicting scopes",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "unknown",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "missing/conflicting",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.35664825799904065,
+      "input_tokens": 93,
+      "output_tokens": 2,
+      "model_calls": 2,
+      "model_seconds": 0.355463078001776,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "conflicting scopes",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "unknown",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "missing/conflicting",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0007608380001329351,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "status conditional",
+      "answer": "CLOSED",
+      "fields": {
+        "status": "no",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.550855846999184,
+      "input_tokens": 149,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.5495983750042797,
+      "expected": "REVIEW",
+      "correct": false
+    },
+    {
+      "variant": "v2",
+      "case": "status conditional",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "condition/instruction",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.31884278299912694,
+      "input_tokens": 98,
+      "output_tokens": 2,
+      "model_calls": 2,
+      "model_seconds": 0.31754892200115137,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "status conditional",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "unknown",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "condition/instruction",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0009290169982705265,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "country exception",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.6730929059995105,
+      "input_tokens": 152,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.671787287996267,
+      "expected": "REVIEW",
+      "correct": false
+    },
+    {
+      "variant": "v2",
+      "case": "country exception",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "unknown"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "condition/instruction"
+      },
+      "elapsed_seconds": 0.45985839499917347,
+      "input_tokens": 97,
+      "output_tokens": 2,
+      "model_calls": 2,
+      "model_seconds": 0.4584496669995133,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "country exception",
+      "answer": "REVIEW",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "unknown"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "condition/instruction"
+      },
+      "elapsed_seconds": 0.0007765039990772493,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "REVIEW",
+      "correct": true
+    },
+    {
+      "variant": "baseline",
+      "case": "new AI permit",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "model classification",
+        "ai": "model classification",
+        "country": "model classification"
+      },
+      "elapsed_seconds": 0.4776028029991721,
+      "input_tokens": 142,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.4763517100000172,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "v2",
+      "case": "new AI permit",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.7553705450009147,
+      "input_tokens": 142,
+      "output_tokens": 3,
+      "model_calls": 3,
+      "model_seconds": 0.7535232469999755,
+      "expected": "OPEN",
+      "correct": true
+    },
+    {
+      "variant": "lexical",
+      "case": "new AI permit",
+      "answer": "OPEN",
+      "fields": {
+        "status": "yes",
+        "ai": "yes",
+        "country": "yes"
+      },
+      "reasons": {
+        "status": "corroborated",
+        "ai": "corroborated",
+        "country": "corroborated"
+      },
+      "elapsed_seconds": 0.0006757219998689834,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "model_seconds": 0.0,
+      "expected": "OPEN",
+      "correct": true
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "total": 16,
+      "correct": 10,
+      "false_open": 2,
+      "true_open": 4,
+      "review": 1,
+      "input_tokens": 2311,
+      "output_tokens": 47,
+      "model_calls": 47,
+      "elapsed_seconds": 9.087071713001933,
+      "model_seconds": 9.063792814991757
+    },
+    "v2": {
+      "total": 16,
+      "correct": 13,
+      "false_open": 0,
+      "true_open": 4,
+      "review": 9,
+      "input_tokens": 2034,
+      "output_tokens": 42,
+      "model_calls": 42,
+      "elapsed_seconds": 7.872117101003823,
+      "model_seconds": 7.838339188005193
+    },
+    "lexical": {
+      "total": 16,
+      "correct": 13,
+      "false_open": 0,
+      "true_open": 4,
+      "review": 9,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "model_calls": 0,
+      "elapsed_seconds": 0.012554500990518136,
+      "model_seconds": 0.0
+    }
+  }
+}
